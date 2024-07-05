@@ -6,6 +6,10 @@ Some mods for [pokered-gbc](https://github.com/dannye/pokered-gbc).
 
 Adds a trade NPC to the Celadon hotel who will exchange a Kadabra for an Alakazam.
 
+### mod-lemonade-evolution
+
+Adds the ability to evolve Machoke with the lemonade you can purchase from the vending machines on the roof of the Celadon department store.
+
 ### mod-mew-encounters
 
 Adds the ability to attract Mew when you play the PokeFlute in the basement level of the Cinnabar Island secret lab.
